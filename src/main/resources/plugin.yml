@@ -1,0 +1,11 @@
+name: LemonNPC
+version: '${project.version}'
+main: com.lemon.npc.LemonNPCPlugin
+api-version: '1.21'
+author: Lemon
+description: Custom NPC plugin with orbiting items, speed controls, and animations
+commands:
+  lemonnpc:
+    description: Manage LemonNPCs
+    aliases: [lnpc]
+    usage: /<command> <create|remove|item|speed|anim> ...
