@@ -1,0 +1,12 @@
+name: LemonNPC
+version: '${project.version}'
+main: com.lemon.npc.LemonNPCPlugin
+api-version: '1.21'
+author: Lemon
+description: Named orbiting item rings synced with NPC scale and height offset
+softdepend: [FancyNpcs]
+commands:
+  lemonnpc:
+    description: Manage named orbiting item rings
+    aliases: [lnpc, lnpcs, fnpc]
+    usage: /<command> <help|create|delete|move|scroll|speed|item|list> ...
