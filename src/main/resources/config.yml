@@ -1,0 +1,22 @@
+# LemonNPC Simple Configuration
+# 1. orbit-speed: ល្បឿនវិលរបស់ item ជុំវិញ (ឧទាហរណ៍: 0.24)
+orbit-speed: 0.24
+
+# 2. item-scale: ទំហំ item (scroll/scale) សម្រាប់ឱ្យរីកតូចធំសមាមាត្រនឹង NPC (ឧទាហរណ៍: 0.5)
+item-scale: 0.5
+
+# 3. npc-height-drop: បន្ថយកម្ពស់ (offset) ឱ្យទាបជាង NPC នៅពេលដាក់លើ NPC (ឧទាហរណ៍: 0.25 ឬ 0.2 / 0.3)
+npc-height-drop: 0.25
+
+# 4. max-rings-per-npc: ចំនួន ring ដែលអាចដាក់លើ NPC តែមួយបាន (ឧទាហរណ៍: 3)
+max-rings-per-npc: 3
+
+# 5. vindicator-effect-enabled: បើក/បិទ effect ផ្សែង Vindicator ពេលធ្លាក់/ប៉ះដី (true/false)
+vindicator-effect-enabled: true
+
+# ឧទាហរណ៍ item ដែលអ្នកអាចប្រើជាមួយ NPC ដូចជា:
+# - GRASS_BLOCK
+# - RED_BED
+preset-items:
+  - GRASS_BLOCK
+  - RED_BED
